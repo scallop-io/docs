@@ -24,7 +24,7 @@ If a position still remains unhealthy after a partial liquidation, the process c
 
 ### When Does Liquidation Happen?
 
-<figure><img src="../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (89).png" alt=""><figcaption></figcaption></figure>
 
 Scallop evaluates each borrower's position by comparing two values:
 

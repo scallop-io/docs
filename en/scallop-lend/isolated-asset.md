@@ -26,14 +26,14 @@ For Example:
 Alice has deposited multiple collateral (USDC, USDT)\
 After Alice has borrowed isolated asset $mUSD, Alice cannot borrow any other asset like SUI, ETH or even $NS (which also isolated asset).
 
-To be able to borrow other asset，Alice need to repay all of her $mUSD debt to be able to borrow other assets including $NS.&#x20;
+To be able to borrow other asset，Alice need to repay all of her $mUSD debt to be able to borrow other assets including $NS.
 {% endhint %}
 
 ## The best way to borrow Isolated Assets
 
 The best way to borrow Isolated asset is using **multiple obligations**, by simply creating new obligation you won't have to do anything with your existing positions.
 
-<figure><img src="../.gitbook/assets/截圖 2024-12-23 下午9.59.49 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/截圖 2024-12-23 下午9.59.49.png" alt=""><figcaption></figcaption></figure>
 
 Once you created, you can see your new obligation and existing ones and switch between them. After depositing collateral asset in new obligation, you can borrow the Isolated Assets.
 

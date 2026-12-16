@@ -1,6 +1,6 @@
 # veSCA
 
-Scallop uses a special form of  $SCA tokens, called veSCA to enhance decentralization. This means that by holding veSCA, owners can enjoy more benefits, making the tokens more useful.
+Scallop uses a special form of $SCA tokens, called veSCA to enhance decentralization. This means that by holding veSCA, owners can enjoy more benefits, making the tokens more useful.
 
 veSCA helps decrease the number of $SCA tokens available, which helps make the token more stable and strengthens the entire Scallop Platform.This approach is key to ensuring Scallop's success and longevity.
 
@@ -23,7 +23,7 @@ The amount of veSCA that you receive is proportional to the SCA and duration loc
 
 You can increase your veSCA value by choosing to extend your staking duration and/or increase your staked amount.
 
-<figure><img src="../.gitbook/assets/image (35).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
 
 The longer you lock the more veSCA you get in return.
 
@@ -65,16 +65,14 @@ $$
 If your **Boost Value** is incorrect, it means it hasn't been refreshed. It will update after you take actions like borrowing, supplying, repaying, staking SCA, or extending the lock period. Alternatively, you can manually refresh your boost by visiting the staking page and clicking the '**Refresh Boost**' button.
 {% endhint %}
 
-
-
 _Formula to calculate earning weight._
 
-<figure><img src="../.gitbook/assets/image (36).png" alt=""><figcaption><p>Formula to calculate earning weight</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (28).png" alt=""><figcaption><p>Formula to calculate earning weight</p></figcaption></figure>
 
 \
-&#xNAN;_&#x46;ormula to calculate earning boost. The percentage of earnings you receive. The minimum is 100%, representing the base earning._
+\&#xNAN;_Formula to calculate earning boost. The percentage of earnings you receive. The minimum is 100%, representing the base earning._
 
-<figure><img src="../.gitbook/assets/image (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
 
 Now, calculating the APR you will receive is
 
@@ -84,23 +82,16 @@ $$
 EarningAPR = PoolIncentiveAPR \times EarningBoost
 $$
 
-
-
 Let’s simulate different scenarios to prove that _veSCA amount_ and _coinAmount_ are correlated. Assuming veSCA total supply is **500,000**.
 
-<figure><img src="../.gitbook/assets/image (38).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
 
 Table above illustrates that when _User Supply Amount_ increases, _veSCA amount_ needs to be increased — to maintain the _Earning APR_, otherwise the _APR_ will decrease.
 
-
-
-
-
-### Loyalty Program (Q2 2024)  <a href="#id-3f52" id="id-3f52"></a>
+### Loyalty Program (Q2 2024) <a href="#id-3f52" id="id-3f52"></a>
 
 The Loyalty Program is designed to reward users when we reach certain revenue milestones. At each milestone, we will conduct a buyback of our tokens, and these tokens will be distributed to users who hold veSCA.<br>
 
 ### Governance (Q3 2024) <a href="#id-4c10" id="id-4c10"></a>
 
-&#x20;   Scallop’s Governance, also known as veSCA, will help enable a higher degree of decentralization.
-
+Scallop’s Governance, also known as veSCA, will help enable a higher degree of decentralization.

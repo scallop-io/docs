@@ -22,7 +22,7 @@ Collateral Weight usually has a value below 1.
 
 How much you can borrow from the **assets pools** depends on your collateral values. Your collateral value is determined using this formula:
 
-<figure><img src="../.gitbook/assets/image (59).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (50).png" alt=""><figcaption></figcaption></figure>
 
 Any changes regarding the **Collateral Weight** of a collateral pool that you deposited into will affect your **Collateral Value**.
 
@@ -30,7 +30,7 @@ Any changes regarding the **Collateral Weight** of a collateral pool that you de
 
 There are multiple coins that have a volatile price. One of the solutions to protecting users from volatile coins, we create a **borrow weight** feature so borrowing a volatile coin will be much “expensive”. The terms of expensive here mean you can only borrow less volatile coins with such collateral. Borrow weight will affect the amount of debt you have. This is how your debt is calculated:
 
-<figure><img src="../.gitbook/assets/image (52).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (43).png" alt=""><figcaption></figcaption></figure>
 
 For example, there are SUI and USDC assets pools.
 

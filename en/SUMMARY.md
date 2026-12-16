@@ -5,6 +5,10 @@
 
 ## What's new ?
 
+```yaml
+hidden: true
+```
+
 * [USDC Native](whats-new/usdc-native.md)
 
 ## Scallop Lend
