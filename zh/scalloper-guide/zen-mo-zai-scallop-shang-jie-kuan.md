@@ -29,7 +29,7 @@
 
 ### 借款
 
-在將資產存入抵押池後，您可以從借貸池中選擇您想借的資產。輸入您想從借貸池中借出的金額，並考慮到借款金額越高，您的債務風險水平就越高，這可能導致您的債務本被清算。
+在將資產存入抵押池後，您可以從借貸池中選擇您想借的資產。輸入您想從借貸池中借出的金額，並考慮到借款金額越高，您的債務風險水平就越高，這可能導致您的債務帳戶被清算。
 
 <figure><img src="../.gitbook/assets/image (12).png" alt="" width="563"><figcaption><p>借出資產</p></figcaption></figure>
 
@@ -56,11 +56,11 @@
 
 ### 避免清算
 
-為避免被清算，您可以將債務的風險水平設置為低於100%。如果您的債務本風險水平超過100%，Scallop將啟動[軟清算](../scallop-lend/liquidations.md#ruan-qing-suan)機制。
+為避免被清算，您可以將債務的風險水平設置為低於100%。如果您的債務帳戶風險水平超過100%，Scallop將啟動[軟清算](../scallop-lend/liquidations.md#ruan-qing-suan)機制。
 
 <figure><img src="../.gitbook/assets/image (16).png" alt=""><figcaption><p>借款儀錶板</p></figcaption></figure>
 
-在這個例子中，債務本的風險水平已達到93%，如果超過100%，我們的抵押資產將被清算。為了防止這種情況發生，我們可以償還之前借入的資產。由於借入的資產僅有USDC，我們可以償還這種資產以降低風險水平百分比。
+在這個例子中，債務帳戶的風險水平已達到93%，如果超過100%，我們的抵押資產將被清算。為了防止這種情況發生，我們可以償還之前借入的資產。由於借入的資產僅有USDC，我們可以償還這種資產以降低風險水平百分比。
 
 <figure><img src="../.gitbook/assets/image (17).png" alt="" width="375"><figcaption><p>還款</p></figcaption></figure>
 
