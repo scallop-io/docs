@@ -16,7 +16,7 @@
 
 推薦連結綁在 veSCA key 上，不是綁在錢包上。如果你持有多個 veSCA key，每個 key 都有各自的連結。
 
-綁定的是被推薦人的**錢包地址**和推薦人的 **veSCA key**，涵蓋這個錢包底下所有 obligation 帳戶。v1 綁定的則是 obligation key。
+綁定的是被推薦人的**錢包地址**和推薦人的 **veSCA key**，涵蓋這個錢包底下所有 債務帳戶。v1 綁定的則是 obligation key。
 
 被推薦人每次借款時，Scallop 會拆分借款手續費：
 

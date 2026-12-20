@@ -42,6 +42,24 @@
   * [主網](integrations/bao-he-xiang-guan-wu-jian-di-zhi/zhu-wang.md)
 * [開發者資源](integrations/kai-fa-zhe-zi-yuan.md)
 
+## Typescript SDK
+
+* [簡介](typescript-sdk/intro.md)
+* [放貸操作](typescript-sdk/lending-operations/README.md)
+  * [供應／提領資產](typescript-sdk/lending-operations/supply-withdraw-asset.md)
+  * [質押／解除質押 Staking Pool（spool）（已棄用）](typescript-sdk/lending-operations/stake-unstake-staking-pools-spool-deprecated.md)
+* [借款操作](typescript-sdk/borrowing-operations/README.md)
+  * [債務帳戶管理](typescript-sdk/borrowing-operations/obligation-account-management.md)
+  * [更新 X-Oracle 資產價格](typescript-sdk/borrowing-operations/updating-x-oracle-asset-prices.md)
+  * [存入／提領抵押品](typescript-sdk/borrowing-operations/deposit-withdraw-collateral.md)
+  * [借出資產](typescript-sdk/borrowing-operations/borrowing-asset.md)
+* [查詢債務帳戶](typescript-sdk/querying-obligation-accounts.md)
+* [領取借款獎勵](typescript-sdk/claim-borrow-incentive-rewards.md)
+* [查詢資金池資料](typescript-sdk/querying-pool-data.md)
+* [查詢使用者投資組合](typescript-sdk/querying-users-portfolio.md)
+* [推薦計畫](typescript-sdk/referral-program.md)
+* [閃電貸款](typescript-sdk/flash-loan.md)
+
 ## other
 
 * [常見問題❔](other/faqs.md)
