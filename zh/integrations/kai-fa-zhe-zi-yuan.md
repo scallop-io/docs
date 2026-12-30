@@ -15,7 +15,3 @@ Scallop Sui SDK (Typescript)
 Scallop Sui Kit (Typescript)
 
 {% embed url="https://github.com/scallop-io/sui-kit" %}
-
-Scallop API 文件
-
-[https://sui.apis.scallop.io/api-docs/](https://sui.apis.scallop.io/api-docs/)

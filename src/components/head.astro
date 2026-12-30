@@ -1,0 +1,19 @@
+---
+import Head from '@astrojs/starlight/components/Head.astro';
+import poppins600 from '@fontsource/poppins/files/poppins-latin-600-normal.woff2?url';
+import roboto400 from '@fontsource/roboto/files/roboto-latin-400-normal.woff2?url';
+import roboto700 from '@fontsource/roboto/files/roboto-latin-700-normal.woff2?url';
+
+const fonts = [roboto400, roboto700, poppins600];
+---
+
+<Head />
+{fonts.map((font) => <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />)}
+{/* Inline: from the CSS file, the browser sometimes skips the fade. */}
+<style is:inline>
+	@media (prefers-reduced-motion: no-preference) {
+		@view-transition {
+			navigation: auto;
+		}
+	}
+</style>

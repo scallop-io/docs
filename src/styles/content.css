@@ -1,0 +1,254 @@
+.sl-markdown-content {
+	line-height: 1.75;
+}
+.sl-markdown-content :is(strong) {
+	color: #fff;
+	font-weight: 700;
+}
+.sl-markdown-content a:not([class]):hover {
+	color: var(--sand);
+}
+.sl-markdown-content figure:not(.frame) {
+	margin: 1.5rem 0;
+	text-align: center;
+}
+.sl-markdown-content figure:not(.frame) img {
+	margin-inline: auto;
+	border-radius: 0.5rem;
+}
+.sl-markdown-content :is(figcaption, .caption) {
+	margin-top: 0.5rem;
+	text-align: center;
+	font-size: 0.875rem;
+	color: var(--sl-color-gray-3);
+}
+.anchor {
+	scroll-margin-top: 6rem;
+}
+.math {
+	margin: 1.5rem 0;
+	overflow-x: auto;
+	font-size: 1.15rem;
+}
+
+:root:not([data-has-toc]) .sl-markdown-content > :is(p, ol) {
+	max-width: 47.5rem;
+}
+
+.hint {
+	position: relative;
+	padding: 0.875rem 1rem 0.875rem 3rem;
+	border-radius: 0.5rem;
+	background: var(--surface);
+	--hint: var(--aqua);
+}
+.hint.warning {
+	--hint: #e8d997;
+}
+.hint.danger {
+	--hint: #ca6460;
+}
+.hint.success {
+	--hint: #7bbba7;
+}
+.hint::before {
+	content: 'i';
+	position: absolute;
+	left: 1rem;
+	top: 1.15rem;
+	width: 1.25rem;
+	height: 1.25rem;
+	border: 1.5px solid;
+	border-radius: 50%;
+	color: var(--hint);
+	font: 600 0.8rem / 1.1rem var(--font-title);
+	text-align: center;
+}
+.hint:is(.warning, .danger)::before {
+	content: '!';
+}
+
+.sl-markdown-content :is(.link-card, .file) {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	margin: 0.75rem 0 0;
+	padding: 0.875rem 1.25rem;
+	border: 1px solid var(--line);
+	border-radius: 0.5rem;
+	color: #fff;
+	text-decoration: none;
+	overflow-wrap: anywhere;
+}
+.sl-markdown-content .link-card:hover {
+	border-color: var(--sand);
+}
+.sl-markdown-content div:has(> .link-card) {
+	margin: 0;
+}
+.link-card span {
+	flex: 1;
+	font: 500 1rem / 1.5 var(--font-title);
+}
+.link-card small,
+.file small {
+	display: block;
+	font: 0.875rem / 1.7 var(--__sl-font);
+	color: var(--sl-color-gray-3);
+}
+.link-card::after {
+	width: 0.5rem;
+	height: 0.5rem;
+	flex-shrink: 0;
+}
+.link-card:hover span {
+	color: var(--sand);
+}
+.file div {
+	flex: 1;
+	min-width: 0;
+}
+.sl-markdown-content .file > * {
+	margin: 0;
+}
+.sl-markdown-content .file a {
+	padding: 0.25rem 0.75rem;
+	border-radius: 0.25rem;
+	background: var(--surface);
+	color: var(--aqua);
+	font-size: 0.875rem;
+	text-decoration: none;
+}
+.sl-markdown-content .file a:hover {
+	background: var(--raised);
+}
+.sl-markdown-content .button {
+	display: inline-block;
+	padding: 0.5rem 1rem;
+	border-radius: 0.25rem;
+	background: #fff;
+	color: var(--ink);
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+	gap: 1rem;
+}
+.cards.large {
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+}
+.sl-markdown-content :is(.cards, .columns) > * {
+	margin-top: 0;
+}
+.card {
+	overflow: hidden;
+	border-radius: 0.5rem;
+	background: var(--surface);
+}
+.sl-markdown-content .card > img {
+	width: 100%;
+	height: auto;
+}
+.card > div {
+	padding: 1rem 1.25rem 1.25rem;
+	font-size: 0.875rem;
+}
+.columns {
+	display: grid;
+	gap: 1.5rem;
+}
+@media (min-width: 50rem) {
+	.columns {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+.tabs [role='tablist'] {
+	display: flex;
+	gap: 0.25rem;
+	overflow-x: auto;
+}
+.sl-markdown-content .tabs [role='tab'] {
+	margin: 0;
+	padding: 0.4rem 0.75rem;
+	border: 1px solid transparent;
+	border-bottom: 0;
+	border-radius: 0.5rem 0.5rem 0 0;
+	background: none;
+	color: #fff;
+	font: 600 0.875rem / 1.5rem var(--font-title);
+	cursor: pointer;
+}
+.sl-markdown-content .tabs [role='tab'][aria-selected='true'] {
+	border-color: #fff;
+	background: var(--surface);
+}
+.sl-markdown-content .tabs [role='tabpanel'] {
+	margin-top: 0;
+}
+.sl-markdown-content .tabs [role='tabpanel'] > :first-child:not(.expressive-code) {
+	margin-top: 1rem;
+}
+.tabs [role='tabpanel'] > .expressive-code:first-child pre {
+	border-start-start-radius: 0 !important;
+}
+
+.expressive-code .copy button {
+	opacity: 0.75;
+}
+.expressive-code .copy button:is(:hover, :focus-visible) {
+	opacity: 1;
+}
+
+.sl-markdown-content thead:not(:has(th:not(:empty))) {
+	display: none;
+}
+.sl-markdown-content table {
+	display: table;
+	width: 100%;
+	font-size: 0.875rem;
+}
+.sl-markdown-content :is(td, th) {
+	padding: 0.75rem 1rem 0.75rem 0;
+	border-bottom: 1px solid var(--line);
+	overflow-wrap: anywhere;
+	vertical-align: top;
+}
+.sl-markdown-content th {
+	padding-block: 0.5rem;
+	color: var(--sl-color-gray-3);
+	font-weight: 400;
+}
+.sl-markdown-content th strong {
+	color: inherit;
+	font-weight: 400;
+}
+
+.sl-markdown-content img[role='button'] {
+	cursor: zoom-in;
+}
+.zoom {
+	max-width: 95vw;
+	max-height: 95vh;
+	background: none;
+	cursor: zoom-out;
+}
+.zoom:focus-visible {
+	outline: 0;
+}
+.zoom img {
+	display: block;
+	max-width: 95vw;
+	max-height: 95vh;
+	width: auto;
+	height: auto;
+}
+
+footer .meta {
+	order: 1;
+	margin-top: 0;
+	font-size: 0.875rem;
+}

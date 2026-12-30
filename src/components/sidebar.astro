@@ -1,0 +1,104 @@
+---
+import Language from '#src/components/language.astro';
+import MenuResizer from '#src/components/menuResizer.astro';
+import SidebarItem from '#src/components/sidebarItem.astro';
+import { visibleGroupsFor } from '#src/nav.ts';
+import { stringsFor } from '#src/strings.ts';
+
+const { locale } = Astro.locals.starlightRoute;
+const groups = visibleGroupsFor(locale);
+const strings = stringsFor(locale);
+---
+
+<MenuResizer />
+
+<div class="md:sl-hidden">
+	<Language />
+</div>
+
+<nav class="docs-nav">
+	{/* Mouse only: keyboard focus already scrolls the menu. */}
+	<div class="menu-scroll up" hidden>
+		<button type="button" tabindex="-1" aria-label={strings.scrollUp}></button>
+	</div>
+	{groups.map((group) => (
+		<div>
+			{group.label && <h2>{group.label}</h2>}
+			<ul>
+				{group.items.map((item) => (
+					<SidebarItem item={item} />
+				))}
+			</ul>
+		</div>
+	))}
+	<div class="menu-scroll down" hidden>
+		<button type="button" tabindex="-1" aria-label={strings.scrollDown}></button>
+	</div>
+</nav>
+
+{/* Runs before paint. Carries open groups and scroll over from the last page. */}
+<script is:inline>
+	(() => {
+		const KEY = `menu-${document.documentElement.lang}`;
+		const pane = document.querySelector('#starlight__sidebar');
+		const groups = [...pane.querySelectorAll('.docs-nav details')];
+
+		let saved = null;
+		try {
+			saved = JSON.parse(sessionStorage.getItem(KEY));
+		} catch {
+			// storage is blocked or broken
+		}
+		if (saved?.open?.length === groups.length) {
+			const opening = groups.filter((group, i) => group.open && !saved.open[i]);
+			groups.forEach((group, i) => {
+				group.open = saved.open[i];
+			});
+			pane.scrollTop = saved.scroll;
+			requestAnimationFrame(() =>
+				requestAnimationFrame(() => {
+					for (const group of opening) group.open = true;
+				}),
+			);
+		}
+
+		const current = pane.querySelector('.docs-nav [aria-current]');
+		if (current) {
+			const link = current.getBoundingClientRect();
+			const view = pane.getBoundingClientRect();
+			if (link.top < view.top + 48 || link.bottom > view.bottom - 48) {
+				pane.scrollTop += link.top - view.top - view.height / 2;
+			}
+		}
+
+		const up = pane.querySelector('.menu-scroll.up');
+		const down = pane.querySelector('.menu-scroll.down');
+		const showArrows = () => {
+			up.hidden = pane.scrollTop < 8;
+			down.hidden = pane.scrollTop + pane.clientHeight > pane.scrollHeight - 8;
+		};
+		const scroll = (direction) => {
+			const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+			pane.scrollBy({
+				top: direction * pane.clientHeight * 0.7,
+				behavior: reduced ? 'instant' : 'smooth',
+			});
+		};
+		up.addEventListener('click', () => scroll(-1));
+		down.addEventListener('click', () => scroll(1));
+		pane.addEventListener('scroll', showArrows, { passive: true });
+		const sizes = new ResizeObserver(showArrows);
+		sizes.observe(pane);
+		sizes.observe(pane.querySelector('.docs-nav'));
+		showArrows();
+
+		addEventListener('pagehide', () => {
+			try {
+				const state = { open: groups.map((group) => group.open), scroll: pane.scrollTop };
+				sessionStorage.setItem(KEY, JSON.stringify(state));
+			} catch {
+				// storage is blocked
+			}
+		});
+	})();
+</script>

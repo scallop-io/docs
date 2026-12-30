@@ -4,8 +4,8 @@
 
 以下是 Scallop 推薦的 Sui 錢包:
 
-* [**Sui Wallet**](https://github.com/MystenLabs/mysten-app-docs/blob/main/mysten-sui-wallet.md)
-* [**Martian**](https://martianwallet.xyz/)
+* **Scallop Wallet** ([Chrome](https://chromewebstore.google.com/detail/scallop-wallet/cofjeilfnmicgcolcdjljnnmonmknfbb), [Android](https://play.google.com/store/apps/details?id=io.scalloplabs.scallop))
+* [**Slush**](https://slush.app/)
 * [**Ethos**](https://twitter.com/EthosWalletXYZ)
 * [**Elli**](https://elliwallet.com/)
 * [**Suiet**](https://suiet.app/)

@@ -1,0 +1,230 @@
+.content-panel {
+	padding-block: 0;
+}
+.content-panel:first-child {
+	padding-top: 1rem;
+}
+.content-panel + .content-panel {
+	border: 0;
+	padding-block: 1.25rem 4rem;
+}
+@media (min-width: 72rem) {
+	.content-panel:first-child {
+		padding-top: 2rem;
+	}
+}
+.content-panel:first-child .sl-container {
+	display: flex;
+	flex-direction: column;
+}
+
+#_top {
+	margin-top: 0.25rem;
+	font-size: var(--sl-text-h1);
+	line-height: 1.5;
+	color: #fff;
+}
+:root:not([data-has-toc]) #_top {
+	margin-top: 0.75rem;
+}
+.lead {
+	margin-top: 0.5rem;
+	font-size: 1.125rem;
+	color: var(--sl-color-gray-3);
+}
+
+.page-top {
+	order: -1;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+	margin-top: 0;
+	font-size: 0.875rem;
+}
+.page-top p,
+.page-top p a {
+	color: var(--aqua);
+	text-decoration: none;
+}
+.page-top p a:hover {
+	text-decoration: underline;
+}
+.page-top p span + span::before {
+	content: '/';
+	margin: 0 0.6rem;
+}
+
+.page-actions {
+	position: relative;
+	display: flex;
+	flex-shrink: 0;
+	margin-inline-start: auto;
+	border: 1px solid var(--line);
+	border-radius: 0.5rem;
+}
+.page-actions button,
+.mcp-apps a {
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+	text-align: start;
+}
+.page-actions svg {
+	flex-shrink: 0;
+	width: 1rem;
+	height: 1rem;
+	fill: currentColor;
+}
+.page-actions > button {
+	border-radius: 0.4375rem 0 0 0.4375rem;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.3rem 0.75rem;
+}
+.page-actions > button:hover,
+.page-actions summary:hover,
+.page-actions [open] > summary {
+	background: var(--raised);
+}
+.page-actions summary {
+	display: grid;
+	place-items: center;
+	width: 2rem;
+	height: 100%;
+	border-inline-start: 1px solid var(--line);
+	border-radius: 0 0.4375rem 0.4375rem 0;
+}
+.page-actions summary::after {
+	margin-top: -0.2rem;
+	border-color: currentColor;
+	rotate: 135deg;
+}
+.page-actions [open] > summary::after {
+	margin-top: 0.2rem;
+	rotate: 315deg;
+}
+.page-actions ul {
+	position: absolute;
+	z-index: 5;
+	inset-inline-end: 0;
+	top: calc(100% + 0.5rem);
+	width: 19rem;
+	margin: 0;
+	padding: 0.5rem;
+	list-style: none;
+	border: 1px solid var(--line);
+	border-radius: 0.75rem;
+	background: var(--surface);
+	box-shadow: 0 0.5rem 1.5rem #0006;
+}
+.page-actions li.line-above {
+	margin-top: 0.5rem;
+	padding-top: 0.5rem;
+	border-top: 1px solid var(--line);
+}
+.page-actions li > * {
+	display: flex;
+	gap: 0.75rem;
+	width: 100%;
+	padding: 0.5rem;
+	border-radius: 0.375rem;
+	color: var(--sl-color-gray-3);
+	text-decoration: none;
+}
+.page-actions li > :is(:hover, :focus-visible) {
+	background: var(--raised);
+}
+.page-actions li svg {
+	margin-top: 0.25rem;
+}
+.page-actions li strong {
+	display: block;
+	color: #fff;
+	font: 500 0.875rem / 1.5rem var(--font-title);
+}
+.page-actions li .out::after {
+	content: '';
+	display: inline-block;
+	width: 0.6rem;
+	height: 0.6rem;
+	margin-inline-start: 0.4rem;
+	background: var(--sl-color-gray-3);
+	clip-path: polygon(20% 0, 100% 0, 100% 80%, 87% 80%, 87% 22%, 9% 100%, 0 91%, 78% 13%, 20% 13%);
+}
+.page-actions li small {
+	display: block;
+	font-size: 0.8125rem;
+	line-height: 1.25rem;
+}
+
+dialog:is(.mcp, .zoom) {
+	margin: auto;
+	padding: 0;
+	border: 0;
+	border-radius: 0.75rem;
+	color: var(--sl-color-gray-1);
+}
+dialog:is(.mcp, .zoom)::backdrop {
+	background: var(--backdrop);
+}
+.mcp {
+	width: min(32rem, calc(100% - 2rem));
+	background: var(--raised);
+}
+.mcp > div {
+	padding: 1.5rem;
+}
+.mcp strong {
+	font: 600 1.25rem / 1.75rem var(--font-title);
+	color: #fff;
+}
+dialog.mcp p {
+	color: var(--sl-color-gray-1);
+}
+.mcp form {
+	float: inline-end;
+}
+.mcp form button {
+	padding: 0 0.5rem;
+	font-size: 1.5rem;
+	line-height: 1.75rem;
+}
+.mcp-value {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	gap: 0.25rem 0.5rem;
+	align-items: center;
+	margin-top: 1rem;
+}
+.mcp-value span {
+	grid-column: 1 / -1;
+	color: var(--sl-color-gray-3);
+}
+.mcp-value code {
+	padding: 0.5rem 0.75rem;
+	border-radius: 0.375rem;
+	background: var(--deep);
+	font: 0.8125rem / 1.5 var(--__sl-font-mono);
+	overflow-wrap: anywhere;
+}
+.page-actions .mcp-value button,
+.mcp-apps a {
+	padding: 0.4rem 0.75rem;
+	border-radius: 0.375rem;
+	background: var(--surface);
+	color: var(--aqua);
+	text-decoration: none;
+}
+.page-actions .mcp-value button:hover,
+.mcp-apps a:hover {
+	background: var(--deep);
+}
+.mcp-apps {
+	display: flex;
+	gap: 0.5rem;
+	margin-top: 1rem;
+}

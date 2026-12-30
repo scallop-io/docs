@@ -1,0 +1,44 @@
+---
+import { stringsFor } from '#src/strings.ts';
+
+const NAME = 'scallop-docs';
+const strings = stringsFor(Astro.locals.starlightRoute.locale);
+const server = new URL('/mcp', Astro.site).href;
+
+const values = [
+	{ label: strings.server, value: server },
+	{ label: 'Claude Code', value: `claude mcp add --transport http ${NAME} ${server}` },
+];
+
+const cursorConfig = encodeURIComponent(btoa(JSON.stringify({ url: server })));
+const vsCodeConfig = encodeURIComponent(JSON.stringify({ name: NAME, type: 'http', url: server }));
+const apps = [
+	{
+		name: 'Cursor',
+		href: `cursor://anysphere.cursor-deeplink/mcp/install?name=${NAME}&config=${cursorConfig}`,
+	},
+	{ name: 'VS Code', href: `vscode:mcp/install?${vsCodeConfig}` },
+];
+---
+
+<dialog class="mcp" aria-labelledby="mcp-title">
+	<div>
+		<form method="dialog">
+			<button type="submit" aria-label={strings.close}>×</button>
+		</form>
+		<strong id="mcp-title">{strings.mcp[0]}</strong>
+		<p>{strings.mcpAbout}</p>
+		{values.map(({ label, value }) => (
+			<p class="mcp-value">
+				<span>{label}</span>
+				<code>{value}</code>
+				<button type="button" data-copy-text={value}>
+					{strings.copy}
+				</button>
+			</p>
+		))}
+		<p class="mcp-apps">
+			{apps.map(({ name, href }) => <a href={href}>{strings.add(name)}</a>)}
+		</p>
+	</div>
+</dialog>

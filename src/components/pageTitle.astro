@@ -1,0 +1,37 @@
+---
+import Breadcrumb from '#src/components/breadcrumb.astro';
+import Icon from '#src/components/icon.astro';
+import PageActions from '#src/components/pageActions.astro';
+import { flatten } from '#src/flatten.ts';
+import { groupsFor } from '#src/nav.ts';
+
+const { entry, id, locale, toc } = Astro.locals.starlightRoute;
+const { title, lead } = entry.data;
+
+const group = groupsFor(locale).find((group) => flatten(group.items).some((item) => item.id === id));
+---
+
+{/* Title first for screen readers; CSS puts the breadcrumb on top. */}
+<h1 id="_top">{title}</h1>
+{group && (
+	<div class="page-top" data-pagefind-ignore>
+		<Breadcrumb group={group} />
+		<PageActions />
+		{toc && (
+			<button
+				type="button"
+				class="toc-button"
+				popovertarget="page-toc"
+				aria-label={Astro.locals.t('tableOfContents.onThisPage')}
+			>
+				<Icon name="toc" />
+			</button>
+		)}
+	</div>
+)}
+{lead && <p class="lead">{lead}</p>}
+
+<script>
+	import '#src/scripts/tabs.ts';
+	import '#src/scripts/imageZoom.ts';
+</script>
