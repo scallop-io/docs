@@ -143,7 +143,7 @@ await client.signAndExecuteTransaction({
 
 Check here the example how to do update price `x_oracle`&#x20;
 
-{% embed url="https://github.com/scallop-io/sui-scallop-sdk/blob/main/src/builders/oracle.ts" %}
+{% embed url="https://github.com/scallop-io/sui-scallop-sdk/blob/main/src/txBuilders/core/oracles/index.ts" %}
 
 We recommend you to call this function using our [Scallop SDK](https://github.com/scallop-io/sui-scallop-sdk), so before calling any function related to liquidation, you need to call update price in the beginning of the [PTB (Programmable Transaction Block)](https://docs.sui.io/guides/developer/sui-101/building-ptb).
 

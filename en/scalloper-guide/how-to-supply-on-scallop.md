@@ -30,4 +30,4 @@ Once the swap is completed, you will automatically receive sCoin in your wallet,
 
 Reminder: You must have SUI in your wallet to pay for gas fees, and the swap fee is 0.01%.
 
-Visit [Lending](/broken/pages/DgmgSUa30HKzqz2CEbm4) and [sCoins](/broken/pages/zdpLeD6u4FjeAhxvtAoL) to get more information
+Visit [Lending](../scallop-lend/lending/README.md) and [sCoins](../scallop-lend/lending/scoin.md) to get more information

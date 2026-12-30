@@ -48,4 +48,3 @@ The native cryptographically-secure fungible protocol token of Scallop (ticker s
 * **Dev & Operation**: Linear unlock over 5 years.
 * **Investors:  U**nlock over 1-3yrs.
 
-<figure><img src="https://lh7-rt.googleusercontent.com/slidesz/AGV_vUcHuEblIUL5jB5U6Uh5s406BdzHI630wqQS8JF-HP1h4hS7GTpVzOYBVSHIGM84npvp99nwEv7M27GN6Y4h2sOnWw2FaSa4B_zgMAM5HUNajxcp_hIB6VvVybToexqFNWomaK2r6YLCizzkgr4LJ5UGGlw_mRg=s2048?key=qv-6nSOS9_VQLQ22j4lLuw" alt=""><figcaption></figcaption></figure>

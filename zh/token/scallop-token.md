@@ -48,4 +48,3 @@ Scallop 的原生代幣（代號 $SCA）是一種可轉移代幣，在 Scallop �
 * **開發 & 營運：**&#x4E94;年內線性解鎖。
 * **戰略夥伴/投資人：**  一到三年內解鎖。
 
-<figure><img src="https://lh7-rt.googleusercontent.com/slidesz/AGV_vUcHuEblIUL5jB5U6Uh5s406BdzHI630wqQS8JF-HP1h4hS7GTpVzOYBVSHIGM84npvp99nwEv7M27GN6Y4h2sOnWw2FaSa4B_zgMAM5HUNajxcp_hIB6VvVybToexqFNWomaK2r6YLCizzkgr4LJ5UGGlw_mRg=s2048?key=qv-6nSOS9_VQLQ22j4lLuw" alt=""><figcaption></figcaption></figure>

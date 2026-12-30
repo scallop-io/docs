@@ -14,7 +14,7 @@ Scallop 依賴於 Pyth、Switchboard 和 Supra[ 預言機](../protocol/oracles.m
 
 **錢包服務風險**
 
-Scallop 支援多種錢包，包括 Martian、Suiet、Elli、Ethos Wallet，以及開源的 Sui 錢包 Sui Wallet。任何 Sui 錢包的漏洞都有可能影響到部分 Scallop 用戶。
+Scallop 支援多種錢包，包括 Scallop Wallet、Slush、Suiet、Elli 和 Ethos Wallet。任何 Sui 錢包的漏洞都有可能影響到部分 Scallop 用戶。
 
 **監管風險**
 

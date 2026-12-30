@@ -4,8 +4,8 @@
 
 These are the Scallop recommended Sui wallets:
 
-* [**Sui Wallet**](https://github.com/MystenLabs/mysten-app-docs/blob/main/mysten-sui-wallet.md)
-* [**Martian**](https://martianwallet.xyz/)
+* **Scallop Wallet** ([Chrome](https://chromewebstore.google.com/detail/scallop-wallet/cofjeilfnmicgcolcdjljnnmonmknfbb), [Android](https://play.google.com/store/apps/details?id=io.scalloplabs.scallop))
+* [**Slush**](https://slush.app/)
 * [**Elli**](https://elliwallet.com/)
 * [**Suiet**](https://suiet.app/)
 * [**OKX**](https://www.okx.com/web3)
