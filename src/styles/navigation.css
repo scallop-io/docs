@@ -1,0 +1,417 @@
+.sidebar-pane .sidebar-content {
+	padding: 1rem 1rem 0;
+}
+/* keeps focused links clear of the sticky title and fade */
+.sidebar-pane {
+	scroll-padding-block: 4rem 3rem;
+}
+/* the faded part is padding, so links at rest stay clear */
+.docs-nav h2 {
+	position: sticky;
+	z-index: 1;
+	top: -0.5rem;
+	margin: 0 0 -0.25rem;
+	padding: 1.5rem 0.75rem 1rem;
+	background: linear-gradient(var(--ink) calc(100% - 1rem), transparent);
+	font-size: 1rem;
+	line-height: 1.5;
+}
+.menu-scroll {
+	position: sticky;
+	z-index: 2;
+	height: 0;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s;
+}
+@media (hover: hover) {
+	.sidebar-pane:hover .menu-scroll {
+		opacity: 1;
+		pointer-events: auto;
+	}
+}
+.menu-scroll.up {
+	top: 0;
+}
+.menu-scroll.down {
+	bottom: 0;
+}
+.menu-scroll button {
+	position: absolute;
+	left: calc(50% - 0.875rem);
+	display: grid;
+	place-items: center;
+	width: 1.75rem;
+	height: 1.75rem;
+	border: 1px solid var(--line);
+	border-radius: 0.5rem;
+	background: var(--ink);
+	color: var(--sl-color-gray-3);
+	cursor: pointer;
+}
+.menu-scroll button:hover {
+	background: var(--raised);
+	color: #fff;
+}
+.menu-scroll.up button {
+	top: 0.375rem;
+}
+.menu-scroll.down button {
+	bottom: 0.5rem;
+}
+.menu-scroll button::after {
+	content: '';
+	width: 0.45rem;
+	height: 0.45rem;
+	margin-top: 0.2rem;
+	border: solid currentColor;
+	border-width: 1.5px 1.5px 0 0;
+	rotate: -45deg;
+}
+.menu-scroll.down button::after {
+	margin-top: -0.2rem;
+	rotate: 135deg;
+}
+.docs-nav::after {
+	content: '';
+	position: sticky;
+	z-index: 1;
+	bottom: 0;
+	display: block;
+	height: 3rem;
+	background: linear-gradient(transparent, var(--ink));
+	pointer-events: none;
+}
+.docs-nav ul {
+	list-style: none;
+	padding: 0;
+}
+.docs-nav li {
+	margin-top: 2px;
+}
+.docs-nav a {
+	display: block;
+	flex: 1;
+	padding: 0.25rem 0.75rem;
+	border-radius: 0.25rem;
+	color: var(--sl-color-gray-1);
+	line-height: 1.5;
+	text-decoration: none;
+}
+.docs-nav a:hover,
+.docs-nav summary:hover {
+	background: var(--surface);
+}
+.docs-nav a[aria-current] {
+	background: var(--raised);
+	color: var(--sand);
+}
+.docs-nav summary {
+	display: flex;
+	align-items: center;
+	border-radius: 0.25rem;
+}
+.docs-nav summary:has([aria-current]) {
+	background: var(--raised);
+}
+.docs-nav summary::after {
+	margin: 0 0.75rem 0 0.5rem;
+}
+.docs-nav details[open] > summary::after {
+	rotate: 135deg;
+}
+.docs-nav details > ul a {
+	padding-inline-start: 1.5rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+	.docs-nav :is(a, summary) {
+		transition:
+			background-color 0.15s,
+			color 0.15s;
+	}
+	.docs-nav summary::after {
+		transition: rotate 0.2s ease-out;
+	}
+	/* without support, groups open at once */
+	.docs-nav details {
+		interpolate-size: allow-keywords;
+	}
+	.docs-nav details::details-content {
+		height: 0;
+		overflow-y: clip;
+		opacity: 0;
+		transition:
+			height 0.2s ease-out,
+			opacity 0.2s,
+			content-visibility 0.2s allow-discrete;
+	}
+	.docs-nav details[open]::details-content {
+		height: auto;
+		opacity: 1;
+	}
+}
+
+/* turned on in head.astro; the menu stays live to show its own animations */
+@media (prefers-reduced-motion: no-preference) {
+	::view-transition-group(*) {
+		animation-duration: 0.15s;
+	}
+	::view-transition-old(root),
+	::view-transition-new(root) {
+		animation-duration: 0.15s;
+	}
+	::view-transition-old(menu) {
+		display: none;
+	}
+	::view-transition-new(menu) {
+		animation: none;
+	}
+}
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		view-transition-name: menu;
+	}
+}
+
+/* typed, so it can animate */
+@property --menu-width {
+	syntax: '<length>';
+	inherits: true;
+	initial-value: 304px;
+}
+.menu-resizer,
+.menu-show {
+	display: none;
+}
+.menu-resizer {
+	background: linear-gradient(var(--sand), var(--sand)) center / 0 no-repeat;
+}
+@media (min-width: 50rem) {
+	:root:not([data-menu-hidden]) .menu-resizer {
+		display: block;
+		position: fixed;
+		z-index: 2;
+		inset-block: var(--sl-nav-height) 0;
+		left: calc(var(--sl-sidebar-width) - 0.375rem);
+		width: 0.6875rem;
+		height: auto;
+		margin: 0;
+		border: 0;
+		cursor: col-resize;
+		touch-action: none;
+	}
+	.menu-resizer:is(:hover, :focus-visible),
+	[data-menu-resizing] .menu-resizer {
+		background-size: 2px;
+	}
+	.menu-resizer:focus-visible {
+		outline: 0;
+	}
+	[data-menu-resizing] {
+		cursor: col-resize;
+		user-select: none;
+	}
+	.docs-nav {
+		min-width: 10.5rem; /* no new line breaks while sliding */
+	}
+	[data-menu-hidden] .sidebar-pane {
+		border-color: transparent;
+		overflow: hidden;
+		scrollbar-gutter: auto;
+	}
+	[data-menu-hidden] .docs-nav {
+		opacity: 0;
+		visibility: hidden;
+	}
+	[data-menu-hidden] .menu-show {
+		display: grid;
+		place-items: center;
+		position: fixed;
+		top: calc(var(--sl-nav-height) + 0.75rem);
+		left: 0.5rem;
+		width: 2.25rem;
+		height: 2.25rem;
+		border: 1px solid var(--line);
+		border-radius: 0.5rem;
+		background: var(--ink);
+		color: var(--sl-color-gray-1);
+		cursor: pointer;
+	}
+	@media (prefers-reduced-motion: no-preference) {
+		[data-menu-ready]:not([data-menu-resizing]),
+		[data-menu-ready][data-menu-hidden] {
+			transition: --menu-width 0.25s ease-out;
+		}
+		[data-menu-ready] .docs-nav {
+			transition:
+				opacity 0.2s,
+				visibility 0.2s;
+		}
+		[data-menu-ready] .menu-show {
+			animation: menu-show-in 0.25s;
+		}
+	}
+	.menu-show:hover {
+		background: var(--raised);
+	}
+	.menu-show svg {
+		width: 1.125rem;
+		height: 1.125rem;
+		fill: currentColor;
+	}
+}
+
+@keyframes menu-show-in {
+	from {
+		opacity: 0;
+		translate: -0.5rem;
+	}
+}
+
+@media (min-width: 72rem) {
+	[data-has-toc] .right-sidebar-container {
+		width: max(16.5rem, (100% - 38rem) / 2);
+	}
+	[data-has-toc] .main-pane {
+		width: calc(100% - max(16.5rem, (100% - 38rem) / 2));
+	}
+}
+.right-sidebar {
+	border: 0;
+}
+#page-toc svg,
+.toc-button svg {
+	width: 1rem;
+	height: 1rem;
+	fill: currentColor;
+}
+#page-toc > button {
+	position: absolute;
+	top: 1.25rem;
+	inset-inline-end: 1.25rem;
+	width: 2rem;
+	border: 0;
+	background: none;
+	color: inherit;
+	font-size: 1.5rem;
+	line-height: 2rem;
+	cursor: pointer;
+}
+#page-toc > button:hover {
+	color: #fff;
+}
+.toc-button {
+	display: grid;
+	place-items: center;
+	flex-shrink: 0;
+	width: 2.25rem;
+	height: 2.25rem;
+	margin-inline-start: -0.5rem;
+	border: 1px solid var(--line);
+	border-radius: 0.5rem;
+	background: none;
+	color: var(--sl-color-gray-1);
+	cursor: pointer;
+}
+.toc-button:hover {
+	background: var(--raised);
+}
+@media (max-width: 71.99rem) {
+	#page-toc {
+		inset: var(--sl-nav-height) 0 0 auto;
+		width: min(17rem, 85vw);
+		height: auto;
+		margin: 0;
+		padding: 1.5rem;
+		border: 0;
+		border-inline-start: 1px solid var(--line);
+		background: var(--ink);
+		color: var(--sl-color-gray-3);
+		transition: translate 0.2s ease-out;
+	}
+	@starting-style {
+		#page-toc:popover-open {
+			translate: 100%;
+		}
+	}
+	#page-toc > svg {
+		position: absolute;
+		top: 1.75rem;
+	}
+	#page-toc h2 {
+		margin-bottom: 1rem;
+		padding-inline-start: 1.5rem;
+		line-height: 1.5rem;
+	}
+	#page-toc a {
+		padding-block: 0.5rem;
+	}
+}
+@media (max-width: 71.99rem) and (prefers-reduced-motion: reduce) {
+	#page-toc {
+		transition: none;
+	}
+}
+@media (min-width: 72rem) {
+	/* not fixed: that is as wide as the window, so titles would not wrap */
+	.right-sidebar {
+		position: sticky;
+		top: var(--sl-nav-height);
+		height: calc(100vh - var(--sl-nav-height));
+		padding-top: 0;
+	}
+	#page-toc {
+		display: block;
+		position: static;
+		width: auto;
+		height: auto;
+		margin: 0;
+		padding: 2rem 1rem 1rem;
+		border: 0;
+		background: none;
+	}
+	#page-toc > :is(svg, button),
+	.toc-button {
+		display: none;
+	}
+}
+#page-toc h2 {
+	font-size: 0.875rem;
+	color: #fff;
+}
+starlight-toc a {
+	text-decoration: none;
+	overflow-wrap: anywhere;
+	--pad-inline: 0rem;
+	font-size: 0.875rem;
+	color: var(--sl-color-gray-3);
+}
+starlight-toc a:hover {
+	color: #fff;
+}
+starlight-toc a[aria-current='true'],
+starlight-toc a[aria-current='true']:hover {
+	color: var(--sand);
+}
+
+.pagination-links {
+	gap: 0.75rem;
+	margin-top: 3rem;
+}
+.pagination-links a {
+	padding: 0.75rem 1rem;
+	border-color: var(--line);
+	box-shadow: none;
+	font-size: 0.75rem;
+	color: var(--sl-color-gray-3);
+}
+.pagination-links a:hover {
+	border-color: var(--sand);
+}
+.pagination-links svg {
+	width: 1.25rem;
+	color: #fff;
+}
+.pagination-links .link-title {
+	font: 600 0.875rem / 1.7 var(--font-title);
+}

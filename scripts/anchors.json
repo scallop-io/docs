@@ -1,0 +1,668 @@
+{
+ "scallop-lend/borrowing": {
+  "Borrow/Outflow/Collateralization Rate Limits": [
+   "borrow-outflow-collateralization-rate-limits"
+  ]
+ },
+ "scallop-lend/isolated-asset": {
+  "The best way to borrow Isolated Assets": [
+   "the-best-way-to-borrow-isolated-assets-1"
+  ]
+ },
+ "protocol/auditing": {
+  "Is Scallop Sui smart contract audited/open-source?": [
+   "is-scallop-sui-smart-contract-audited-open-source"
+  ],
+  "Core Smart Contract (Lending / Borrowing)": [
+   "core-smart-contract-lending-borrowing"
+  ]
+ },
+ "integrations/core-architecture": {
+  "Collateral Weight": [
+   "collateral-weight",
+   "collateral-weight-1"
+  ]
+ },
+ "typescript-sdk/lending-operations/supply-withdraw-asset": {
+  "Using ScallopClient": [
+   "using-scallopclient",
+   "using-scallopclient-1"
+  ],
+  "Using ScallopBuilder": [
+   "using-scallopbuilder",
+   "using-scallopbuilder-1"
+  ]
+ },
+ "typescript-sdk/lending-operations/stake-unstake-staking-pools-spool-deprecated": {
+  "Using ScallopClient": [
+   "using-scallopclient",
+   "using-scallopclient-1"
+  ],
+  "Using ScallopBuilder": [
+   "using-scallopbuilder",
+   "using-scallopbuilder-1"
+  ]
+ },
+ "typescript-sdk/borrowing-operations/deposit-withdraw-collateral": {
+  "Using ScallopClient": [
+   "using-scallopclient",
+   "using-scallopclient-1"
+  ],
+  "Using ScallopBuilder": [
+   "using-scallopbuilder",
+   "using-scallopbuilder-1"
+  ]
+ },
+ "typescript-sdk/borrowing-operations/borrowing-asset": {
+  "Using ScallopClient": [
+   "using-scallopclient",
+   "using-scallopclient-1"
+  ],
+  "Using ScallopBuilder": [
+   "using-scallopbuilder",
+   "using-scallopbuilder-1"
+  ]
+ },
+ "typescript-sdk/claim-borrow-incentive-rewards": {
+  "Stake/Unstake Obligation Account": [
+   "stake-unstake-obligation-account"
+  ],
+  "Using ScallopClient": [
+   "using-scallopclient",
+   "using-scallopclient-1"
+  ],
+  "Using ScallopBuilder": [
+   "using-scallopbuilder",
+   "using-scallopbuilder-1"
+  ]
+ },
+ "zh": {
+  "**Sui 是什麼？**": [
+   "sui-shi-shen-mo"
+  ]
+ },
+ "zh/scallop-lend/start": {
+  "Sui 錢包": [
+   "sui-qian-bao"
+  ],
+  "如何取得 SUI": [
+   "ru-he-qu-de-sui"
+  ],
+  "跨鏈轉移資產到 Sui": [
+   "kua-lian-zhuan-yi-zi-chan-dao-sui"
+  ]
+ },
+ "zh/scallop-lend/lending/scoin": {
+  "**sCoin 是什麼?**": [
+   "scoin-shi-shen-mo"
+  ]
+ },
+ "zh/scallop-lend/zhai-wu": {
+  "深度了解債務物件": [
+   "shen-du-liao-jie-zhai-wu-wu-jian"
+  ]
+ },
+ "zh/scallop-lend/borrowing": {
+  "設置帳號": [
+   "she-zhi-zhang-hao"
+  ],
+  "可轉移子帳戶": [
+   "ke-zhuan-yi-zi-zhang-hu"
+  ],
+  "抵押資產": [
+   "di-ya-zi-chan"
+  ],
+  "抵押品權重": [
+   "di-ya-pin-quan-zhong"
+  ],
+  "借款權重": [
+   "jie-kuan-quan-zhong"
+  ],
+  "借款/流出/抵押率 限制": [
+   "jie-kuan-liu-chu-di-yal-xian-zhi"
+  ]
+ },
+ "zh/scallop-lend/interest-rate": {
+  "動態利率": [
+   "dong-tai-li-l"
+  ],
+  "可升級的協議參數": [
+   "ke-sheng-ji-de-xie-yi-can-shu"
+  ],
+  "三線性利率模型": [
+   "san-xian-xing-lilmo-xing"
+  ],
+  "Scallop 利率模型": [
+   "scallop-lilmo-xing"
+  ]
+ },
+ "zh/scallop-lend/liquidations": {
+  "概述": [
+   "gai-shu"
+  ],
+  "風險等級：何時會觸發清算？": [
+   "feng-xian-deng-ji-he-shi-hui-chu-fa-qing-suan"
+  ],
+  "軟清算": [
+   "ruan-qing-suan"
+  ],
+  "清算罰款與獎勵": [
+   "qing-suan-fa-kuan-yu-jiang-li"
+  ],
+  "誰可以執行清算？": [
+   "shui-ke-yi-zhi-xing-qing-suan"
+  ],
+  "如何避免被清算": [
+   "ru-he-bi-mian-bei-qing-suan"
+  ]
+ },
+ "zh/scallop-lend/risks": {
+  "使用Scallop的潛在風險": [
+   "shi-yong-scallop-de-qian-zai-feng-xian"
+  ]
+ },
+ "zh/scallop-lend/ge-li-zi-chan": {
+  "什麼是隔離資產？": [
+   "shen-mo-shi-ge-li-zi-chan"
+  ],
+  "隔離資產與非隔離資產的差異": [
+   "ge-li-zi-chan-yu-fei-ge-li-zi-chan-de-cha-yi"
+  ],
+  "如何借貸隔離資產": [
+   "ru-he-jie-dai-ge-li-zi-chan"
+  ],
+  "借貸隔離資產的最佳方法": [
+   "jie-dai-ge-li-zi-chan-de-zui-jia-fang-fa"
+  ],
+  "馬上開始借貸隔離資產！": [
+   "ma-shang-kai-shi-jie-dai-ge-li-zi-chan"
+  ]
+ },
+ "zh/scallop-lend/xin-xing-zi-chan": {
+  "現有資產類型介紹": [
+   "xian-you-zi-chan-lei-xing-jie-shao"
+  ],
+  "Main Assets（主資產）": [
+   "main-assets-zhu-zi-chan"
+  ],
+  "Isolated Assets（隔離資產）": [
+   "isolated-assets-ge-li-zi-chan"
+  ],
+  "初期納入之 Emerging 資產": [
+   "chu-qi-na-ru-zhi-emerging-zi-chan"
+  ]
+ },
+ "zh/protocol/shu-ju": {
+  "資產種類": [
+   "zi-chan-zhong-lei"
+  ],
+  "利率模型": [
+   "lilmo-xing"
+  ],
+  "風險模型": [
+   "feng-xian-mo-xing"
+  ]
+ },
+ "zh/protocol/fei-yong": {
+  "借款費用": [
+   "jie-kuan-fei-yong"
+  ],
+  "借款利息費用": [
+   "jie-kuan-li-xi-fei-yong"
+  ],
+  "清算費用": [
+   "qing-suan-fei-yong"
+  ],
+  "閃電貸費用": [
+   "shan-dian-dai-fei-yong"
+  ],
+  "Sui 網路費用": [
+   "sui-wang-lu-fei-yong"
+  ],
+  "預言機費用": [
+   "yu-yan-ji-fei-yong"
+  ]
+ },
+ "zh/protocol/auditing": {
+  "Scallop的Sui智能合約受過資安審計與開源嗎?": [
+   "scallop-de-sui-zhi-neng-he-yue-shou-guo-zi-an-shen-ji-yu-kai-yuan-ma"
+  ],
+  "核心智能合約 (借貸)": [
+   "he-xin-zhi-neng-he-yue-jie-dai"
+  ],
+  "sCoin 封包": [
+   "scoin-feng-bao"
+  ],
+  "SCA (Scallop 代幣)": [
+   "sca-scallop-dai-bi"
+  ],
+  "借款激勵": [
+   "jie-kuan-ji-li"
+  ]
+ },
+ "zh/protocol/oracles": {
+  "**多重預言機 (規劃中)**": [
+   "duo-chong-yu-yan-ji-gui-hua-zhong"
+  ],
+  "**聚合多預言機策略 (規劃中)**": [
+   "ju-he-duo-yu-yan-ji-ce-le-gui-hua-zhong"
+  ],
+  "**\\*TWAP 預言機 (開發中)**": [
+   "twap-yu-yan-ji-kai-fa-zhong"
+  ]
+ },
+ "zh/protocol/bug-bounty": {
+  "摘要&#x20;": [
+   "zhai-yao"
+  ],
+  "賞金支付": [
+   "shang-jin-zhi-fu"
+  ]
+ },
+ "zh/token/scallop-token": {
+  "代幣分配": [
+   "dai-bi-fen-pei"
+  ],
+  "詳解:": [
+   "xiang-jie"
+  ],
+  "代幣解鎖計畫": [
+   "dai-bi-jie-suo-ji-hua"
+  ]
+ },
+ "zh/token/vesca": {
+  "持有veSCA的好處": [
+   "chi-you-vesca-de-hao-chu"
+  ],
+  "怎麼取得veSCA?": [
+   "zen-mo-qu-de-vesca"
+  ],
+  "veSCA 公式": [
+   "vesca-gong-shi"
+  ],
+  "**鎖倉規則**": [
+   "suo-cang-gui-ze"
+  ],
+  "**鎖定更多 SCA**": [
+   "suo-ding-geng-duo-sca"
+  ],
+  "**贖回** veSCA": [
+   "shu-hui-vesca"
+  ],
+  "veSCA 用途": [
+   "vesca-yong-tu"
+  ]
+ },
+ "zh/token/tui-jian-ma": {
+  "v2 的新功能": [
+   "v2-de-xin-gong-neng"
+  ],
+  "運作方式": [
+   "yun-zuo-fang-shi"
+  ],
+  "等級費率表": [
+   "deng-ji-feilbiao"
+  ],
+  "自我推薦": [
+   "zi-wo-tui-jian"
+  ],
+  "範例": [
+   "fan-li"
+  ],
+  "範例一：推薦朋友": [
+   "fan-li-yi-tui-jian-peng-you"
+  ],
+  "範例二：綁定自己的連結": [
+   "fan-li-er-bang-ding-zi-ji-de-lian-jie"
+  ],
+  "如何生成推薦連結": [
+   "ru-he-sheng-cheng-tui-jian-lian-jie"
+  ],
+  "如何接受推薦": [
+   "ru-he-jie-shou-tui-jian"
+  ],
+  "如何更換推薦人": [
+   "ru-he-geng-huan-tui-jian-ren"
+  ],
+  "如何解綁": [
+   "ru-he-jie-bang"
+  ],
+  "如何領取獎勵": [
+   "ru-he-ling-qu-jiang-li"
+  ]
+ },
+ "zh/token/tuan-dui-kong-zhi-sca-di-zhi": {
+  "團隊 SCA": [
+   "tuan-dui-sca"
+  ],
+  "團隊控制預算": [
+   "tuan-dui-kong-zhi-yu-suan"
+  ]
+ },
+ "zh/integrations/bao-he-xiang-guan-wu-jian-di-zhi/zhu-wang": {
+  "版本上限主要物件地址": [
+   "ban-ben-shang-xian-zhu-yao-wu-jian-di-zhi"
+  ],
+  "預言機物件地址": [
+   "yu-yan-ji-wu-jian-di-zhi"
+  ],
+  "包地址 Packages&#x20;": [
+   "bao-di-zhi-packages"
+  ]
+ },
+ "zh/typescript-sdk/intro": {
+  "安裝": [
+   "an-zhuang"
+  ],
+  "核心類別": [
+   "he-xin-lei-bie"
+  ],
+  "類別依賴關係": [
+   "lei-bie-yi-lai-guan-xi"
+  ],
+  "初始化": [
+   "chu-shi-hua"
+  ],
+  "必要參數": [
+   "bi-yao-can-shu"
+  ],
+  "所有參數": [
+   "suo-you-can-shu"
+  ],
+  "使用 Scallop 類別": [
+   "shi-yong-scallop-lei-bie"
+  ],
+  "不使用 Scallop 類別": [
+   "bu-shi-yong-scallop-lei-bie"
+  ],
+  "讀取傳輸方式（gRPC 或 GraphQL）": [
+   "du-qu-chuan-shu-fang-shi-grpc-huo-graphql"
+  ],
+  "精簡匯入": [
+   "jing-jian-hui-ru"
+  ],
+  "日誌與錯誤": [
+   "ri-zhi-yu-cuo-wu"
+  ]
+ },
+ "zh/typescript-sdk/lending-operations/supply-withdraw-asset": {
+  "供應資產": [
+   "gong-ying-zi-chan"
+  ],
+  "使用 ScallopClient": [
+   "shi-yong-scallopclient",
+   "shi-yong-scallopclient-1"
+  ],
+  "使用 ScallopBuilder": [
+   "shi-yong-scallopbuilder",
+   "shi-yong-scallopbuilder-1"
+  ],
+  "提領資產": [
+   "ti-ling-zi-chan"
+  ]
+ },
+ "zh/typescript-sdk/lending-operations/stake-unstake-staking-pools-spool-deprecated": {
+  "**質押到 spool**": [
+   "zhi-ya-dao-spool"
+  ],
+  "使用 ScallopClient": [
+   "shi-yong-scallopclient",
+   "shi-yong-scallopclient-1"
+  ],
+  "使用 ScallopBuilder": [
+   "shi-yong-scallopbuilder",
+   "shi-yong-scallopbuilder-1"
+  ],
+  "**從 spool 解除質押**": [
+   "cong-spool-jie-chu-zhi-ya"
+  ]
+ },
+ "zh/typescript-sdk/borrowing-operations/obligation-account-management": {
+  "什麼是債務帳戶": [
+   "shen-mo-shi-zhai-wu-zhang-hu"
+  ],
+  "建立債務帳戶": [
+   "jian-li-zhai-wu-zhang-hu"
+  ],
+  "使用 ScallopClient": [
+   "shi-yong-scallopclient"
+  ],
+  "使用 ScallopBuilder": [
+   "shi-yong-scallopbuilder"
+  ]
+ },
+ "zh/typescript-sdk/borrowing-operations/updating-x-oracle-asset-prices": {
+  "什麼是 X-Oracle": [
+   "shen-mo-shi-xoracle"
+  ],
+  "更新資產價格": [
+   "geng-xin-zi-chan-jia-ge"
+  ]
+ },
+ "zh/typescript-sdk/borrowing-operations/deposit-withdraw-collateral": {
+  "存入抵押品": [
+   "cun-ru-di-ya-pin"
+  ],
+  "使用 ScallopClient": [
+   "shi-yong-scallopclient",
+   "shi-yong-scallopclient-1"
+  ],
+  "使用 ScallopBuilder": [
+   "shi-yong-scallopbuilder",
+   "shi-yong-scallopbuilder-1"
+  ],
+  "提領抵押品": [
+   "ti-ling-di-ya-pin"
+  ]
+ },
+ "zh/typescript-sdk/borrowing-operations/borrowing-asset": {
+  "借出資產": [
+   "jie-chu-zi-chan"
+  ],
+  "使用 ScallopClient": [
+   "shi-yong-scallopclient",
+   "shi-yong-scallopclient-1"
+  ],
+  "使用 ScallopBuilder": [
+   "shi-yong-scallopbuilder",
+   "shi-yong-scallopbuilder-1"
+  ],
+  "償還資產": [
+   "chang-huan-zi-chan"
+  ]
+ },
+ "zh/typescript-sdk/querying-obligation-accounts": {
+  "取得持有的債務帳戶": [
+   "qu-de-chi-you-de-zhai-wu-zhang-hu"
+  ],
+  "取得債務帳戶資訊": [
+   "qu-de-zhai-wu-zhang-hu-zi-xun"
+  ],
+  "`ObligationAccount` 的主要欄位": [
+   "obligationaccount-de-zhu-yao-lan-wei"
+  ],
+  "查詢債務帳戶原始資料": [
+   "cha-xun-zhai-wu-zhang-hu-yuan-shi-zi-liao"
+  ],
+  "檢查債務帳戶是否被鎖定": [
+   "jian-cha-zhai-wu-zhang-hu-shi-fou-bei-suo-ding"
+  ]
+ },
+ "zh/typescript-sdk/claim-borrow-incentive-rewards": {
+  "質押／解除質押債務帳戶": [
+   "zhi-ya-jie-chu-zhi-ya-zhai-wu-zhang-hu"
+  ],
+  "使用 ScallopClient": [
+   "shi-yong-scallopclient",
+   "shi-yong-scallopclient-1"
+  ],
+  "使用 ScallopBuilder": [
+   "shi-yong-scallopbuilder",
+   "shi-yong-scallopbuilder-1"
+  ],
+  "查詢可領取的獎勵": [
+   "cha-xun-ke-ling-qu-de-jiang-li"
+  ],
+  "領取獎勵": [
+   "ling-qu-jiang-li"
+  ]
+ },
+ "zh/typescript-sdk/querying-pool-data": {
+  "取得市場資金池": [
+   "qu-de-shi-chang-zi-jin-chi"
+  ],
+  "`MarketPool` 的主要欄位": [
+   "marketpool-de-zhu-yao-lan-wei"
+  ],
+  "取得市場抵押品": [
+   "qu-de-shi-chang-di-ya-pin"
+  ],
+  "取得資金池上限": [
+   "qu-de-zi-jin-chi-shang-xian"
+  ],
+  "取得閃電貸款手續費": [
+   "qu-de-shan-dian-dai-kuan-shou-xu-fei"
+  ],
+  "取得隔離資產": [
+   "qu-de-ge-li-zi-chan"
+  ],
+  "取得總鎖倉價值": [
+   "qu-de-zong-suo-cang-jia-zhi"
+  ],
+  "取得幣價": [
+   "qu-de-bi-jia"
+  ],
+  "取得借款獎勵池": [
+   "qu-de-jie-kuan-jiang-li-chi"
+  ]
+ },
+ "zh/typescript-sdk/querying-users-portfolio": {
+  "取得使用者投資組合": [
+   "qu-de-shi-yong-zhe-tou-zi-zu-he"
+  ],
+  "取得放貸部位": [
+   "qu-de-fang-dai-bu-wei"
+  ],
+  "取得借款部位": [
+   "qu-de-jie-kuan-bu-wei"
+  ],
+  "取得錢包餘額": [
+   "qu-de-qian-bao-yu-e"
+  ],
+  "取得 veSCA": [
+   "qu-de-vesca"
+  ],
+  "將 Market Coin 遷移為 sCoin": [
+   "jiang-market-coin-qian-yi-wei-scoin"
+  ]
+ },
+ "zh/typescript-sdk/referral-program": {
+  "綁定推薦人": [
+   "bang-ding-tui-jian-ren"
+  ],
+  "查詢推薦綁定": [
+   "cha-xun-tui-jian-bang-ding"
+  ],
+  "解除綁定推薦人": [
+   "jie-chu-bang-ding-tui-jian-ren"
+  ],
+  "領取推薦收益": [
+   "ling-qu-tui-jian-shou-yi"
+  ]
+ },
+ "zh/typescript-sdk/flash-loan": {
+  "查詢閃電貸款手續費": [
+   "cha-xun-shan-dian-dai-kuan-shou-xu-fei"
+  ],
+  "借出並歸還閃電貸款": [
+   "jie-chu-bing-gui-huan-shan-dian-dai-kuan"
+  ],
+  "使用 ScallopClient": [
+   "shi-yong-scallopclient"
+  ],
+  "使用 ScallopBuilder": [
+   "shi-yong-scallopbuilder"
+  ]
+ },
+ "zh/other/faqs": {
+  "Scallop 的背後團隊是誰？": [
+   "scallop-de-bei-hou-tuan-dui-shi-shui"
+  ],
+  "為什麼我需要支付超過欠款的金額？": [
+   "wei-shen-mo-wo-xu-yao-zhi-fu-chao-guo-qian-kuan-de-jine"
+  ]
+ },
+ "zh/other/brand-kit": {
+  "品牌標誌 (Logo)": [
+   "pin-pai-biao-zhi-logo"
+  ],
+  "標誌組合形式（Logo Configurations）": [
+   "biao-zhi-zu-he-xing-shi-logo-configurations"
+  ],
+  "標誌配色規範 (Logo Color Configurations)": [
+   "biao-zhi-pei-se-gui-fan-logo-color-configurations"
+  ],
+  "標誌的最少預留空間": [
+   "biao-zhi-de-zui-shao-yu-liu-kong-jian"
+  ],
+  "標誌使用注意事項": [
+   "biao-zhi-shi-yong-zhu-yi-shi-xiang"
+  ],
+  "子品牌 (Sub-brands)": [
+   "zi-pin-pai-subbrands"
+  ],
+  "配色": [
+   "pei-se"
+  ],
+  "品牌配色 (Brand Colors)": [
+   "pin-pai-pei-se-brand-colors"
+  ],
+  "功能配色 (Functional Colors)": [
+   "gong-neng-pei-se-functional-colors"
+  ],
+  "字體系統 (Typography)": [
+   "zi-ti-xi-tong-typography"
+  ]
+ },
+ "zh/scalloper-guide/zen-mo-zai-scallop-shang-fang-dai-cun-kuan": {
+  "供應": [
+   "gong-ying"
+  ]
+ },
+ "zh/scalloper-guide/zen-mo-zai-scallop-shang-jie-kuan": {
+  "借款": [
+   "jie-kuan",
+   "jie-kuan-1"
+  ],
+  "存入抵押品": [
+   "cun-ru-di-ya-pin"
+  ],
+  "借款 APR & 獎勵 APR": [
+   "jie-kuan-apr-jiang-li-apr"
+  ],
+  "避免清算": [
+   "bi-mian-qing-suan"
+  ],
+  "提領抵押品": [
+   "ti-ling-di-ya-pin"
+  ]
+ },
+ "zh/scalloper-guide/zen-mo-bi-mian-qing-suan": {
+  "提醒": [
+   "ti-xing"
+  ]
+ },
+ "scallop-lend/emerging-asset": {
+  "Existing Scallop Assets&#x20;": [
+   "existing-scallop-assets"
+  ]
+ },
+ "protocol/bug-bounty": {
+  "Summary&#x20;": [
+   "summary"
+  ],
+  "Payouts&#x20;": [
+   "payouts"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+---
+import { flatten } from '#src/flatten.ts';
+import { href, type Item } from '#src/nav.ts';
+
+const { item } = Astro.props as { item: Item };
+const { id } = Astro.locals.starlightRoute;
+const open = [item, ...flatten(item.items)].some((page) => page.id === id);
+const current = item.id === id ? 'page' : undefined;
+---
+
+<li>
+	{item.items.length ? (
+		<details open={open}>
+			<summary aria-label={item.label}>
+				<a href={href(item.id)} aria-current={current}>
+					{item.label}
+				</a>
+			</summary>
+			<ul>
+				{item.items.map((child) => (
+					<Astro.self item={child} />
+				))}
+			</ul>
+		</details>
+	) : (
+		<a href={href(item.id)} aria-current={current}>
+			{item.label}
+		</a>
+	)}
+</li>

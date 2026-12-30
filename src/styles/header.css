@@ -1,0 +1,145 @@
+/* older Safari has no blur: solid header */
+@supports (backdrop-filter: blur(1px)) {
+	header.header {
+		background: color-mix(in srgb, var(--ink) 88%, transparent);
+		backdrop-filter: blur(12px);
+	}
+}
+
+/* The logo file has empty space around it. */
+.site-title img {
+	height: 3.875rem;
+	max-width: none;
+	margin: -0.75rem -0.75rem -0.75rem -0.625rem;
+}
+.header > :has(> site-search) {
+	justify-content: flex-end;
+}
+site-search button[data-open-modal] {
+	border-color: transparent;
+	border-radius: 0.5rem;
+	color: var(--sl-color-gray-3);
+}
+site-search button[data-open-modal]:hover {
+	border-color: var(--line);
+	color: #fff;
+}
+@media (min-width: 50rem) {
+	site-search button[data-open-modal] {
+		width: 20rem;
+		max-width: 20rem;
+		height: 2.5rem;
+		background: var(--surface);
+	}
+}
+.language {
+	display: inline-flex;
+	padding: 0.25rem;
+	border-radius: 0.5rem;
+	background: var(--deep);
+	font: 600 0.875rem / 1.5rem var(--font-title);
+}
+.language a {
+	padding: 0.125rem 0.5rem;
+	border-radius: 0.25rem;
+	color: #fff;
+	text-decoration: none;
+	white-space: nowrap;
+}
+.language a[aria-current] {
+	background: #fff;
+	color: var(--ink);
+}
+
+.header .social-icons {
+	display: none;
+}
+button.sl-menu-button {
+	background: none;
+	box-shadow: none;
+	color: #fff;
+}
+
+site-search dialog {
+	border: 0 !important;
+	border-radius: 0.75rem !important;
+	background: var(--raised) !important;
+}
+site-search dialog::backdrop {
+	background: var(--backdrop);
+	backdrop-filter: none;
+}
+site-search .dialog-frame {
+	padding: 0.75rem !important;
+}
+#starlight__search {
+	--pagefind-ui-background: var(--surface);
+	--pagefind-ui-border: transparent;
+	--sl-search-corners: 0.25rem;
+	--sl-search-result-spacing: 0.25rem;
+	--sl-search-result-pad-block: 0.625rem;
+}
+#starlight__search input:focus {
+	--pagefind-ui-border: var(--line);
+	outline: 0;
+}
+#starlight__search .pagefind-ui__message {
+	color: var(--sl-color-gray-3);
+	font-weight: 400;
+	font-size: 0.875rem;
+}
+#starlight__search
+	:is(.pagefind-ui__result-title:not(:where(.pagefind-ui__result-nested *)), .pagefind-ui__result-nested) {
+	background: none;
+	border-radius: 0.25rem;
+	outline: 0;
+}
+#starlight__search
+	:is(.pagefind-ui__result-title:not(:where(.pagefind-ui__result-nested *)), .pagefind-ui__result-nested):is(
+		:hover,
+		:focus-within
+	) {
+	background: var(--deep);
+}
+#starlight__search .pagefind-ui__result-nested::before {
+	display: none;
+}
+#starlight__search .pagefind-ui__result-link {
+	font-family: var(--font-title);
+	font-size: 0.875rem;
+}
+#starlight__search .pagefind-ui__result-excerpt {
+	font-size: 0.8125rem;
+	color: var(--sl-color-gray-3);
+}
+
+.quick-links {
+	padding: 1rem 0 0.25rem;
+}
+.quick-links h2 {
+	margin: 0;
+	padding: 0 0.75rem 0.375rem;
+	font-size: 0.875rem;
+	color: var(--sl-color-gray-3);
+}
+.quick-links a {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: baseline;
+	column-gap: 1rem;
+	padding: 0.5rem 0.75rem;
+	border-radius: 0.25rem;
+	color: #fff;
+	text-decoration: none;
+}
+.quick-links a:hover {
+	background: var(--deep);
+}
+.quick-links small {
+	font-size: 0.8125rem;
+	color: var(--sl-color-gray-3);
+}
+.search-container:has(.pagefind-ui__drawer:not(.pagefind-ui__hidden)) .quick-links {
+	display: none;
+}

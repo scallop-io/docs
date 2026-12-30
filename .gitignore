@@ -1,1 +1,11 @@
 .claude/
+node_modules/
+.env*
+dist/
+.astro/
+.vercel/
+.DS_Store
+# Generated from en/ and zh/ by scripts/content/
+src/content/docs/
+src/generated/
+public/

@@ -1,0 +1,57 @@
+---
+import Icon from '#src/components/icon.astro';
+import McpDialog from '#src/components/mcpDialog.astro';
+import MenuItem from '#src/components/menuItem.astro';
+import { href } from '#src/nav.ts';
+import { stringsFor } from '#src/strings.ts';
+
+const { entry, id, locale } = Astro.locals.starlightRoute;
+const strings = stringsFor(locale);
+
+const markdownUrl = `${href(id || 'index')}.md`;
+const editUrl = `https://github.com/scallop-io/docs/edit/master/${encodeURI(entry.data.file ?? '')}`;
+const question = encodeURIComponent(
+	`Read ${new URL(markdownUrl, Astro.site)} and answer questions about the content.`,
+);
+---
+
+<div
+	class="page-actions"
+	data-pagefind-ignore
+	data-copy={markdownUrl}
+	data-copied={strings.copied}
+	data-failed={strings.failed}
+>
+	<button type="button" data-copy-page>
+		<Icon name="copy" />
+		<span aria-live="polite">{strings.copy}</span>
+	</button>
+	<details>
+		<summary aria-label={strings.more}></summary>
+		<ul>
+			<li>
+				<MenuItem icon="copy" text={strings.page} data-copy-page />
+			</li>
+			<li>
+				<MenuItem icon="markdown" text={strings.markdown} href={markdownUrl} />
+			</li>
+			<li class="line-above">
+				<MenuItem icon="chatgpt" text={strings.chatgpt} href={`https://chatgpt.com/?q=${question}`} />
+			</li>
+			<li>
+				<MenuItem icon="claude" text={strings.claude} href={`https://claude.ai/new?q=${question}`} />
+			</li>
+			<li class="line-above">
+				<MenuItem icon="mcp" text={strings.mcp} data-open-mcp />
+			</li>
+			<li class="line-above">
+				<MenuItem icon="github" text={strings.github} href={editUrl} />
+			</li>
+		</ul>
+	</details>
+	<McpDialog />
+</div>
+
+<script>
+	import '#src/scripts/pageActions.ts';
+</script>

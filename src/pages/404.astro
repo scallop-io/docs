@@ -1,0 +1,23 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+
+// Vercel serves this for every wrong URL, so it has both languages.
+const links = [
+	{ href: '/', lang: 'en', title: 'Go to the home page', about: 'Or use the search at the top.' },
+	{ href: '/zh', lang: 'zh-TW', title: '回到首頁', about: '找不到此頁面。您也可以使用上方的搜尋。' },
+];
+---
+
+<StarlightPage
+	frontmatter={{ title: 'Page not found', template: 'splash', tableOfContents: false, pagefind: false }}
+>
+	<p>This page does not exist, or it has moved.</p>
+	{links.map(({ href, lang, title, about }) => (
+		<a class="link-card" href={href} lang={lang}>
+			<span>
+				{title}
+				<small>{about}</small>
+			</span>
+		</a>
+	))}
+</StarlightPage>

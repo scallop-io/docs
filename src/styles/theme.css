@@ -1,0 +1,89 @@
+:root {
+	--ink: #141e2e;
+	--surface: #1d2531;
+	--raised: #252e3d;
+	--deep: #0d1621;
+	--aqua: #88bcc8;
+	--sand: #f3bba7;
+	--line: #ffffff33;
+	--backdrop: #0d1621b3;
+	--code: var(--surface);
+
+	--sl-font: 'Roboto', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC';
+	--sl-font-mono: 'Roboto Mono';
+	--font-title: 'Poppins', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', sans-serif;
+	--sl-nav-height: 4.5rem;
+	--sl-nav-pad-x: 1rem;
+	--sl-mobile-toc-height: 0rem;
+	--sl-content-width: 48.5rem;
+	--sl-content-pad-x: 1rem;
+	--sl-sidebar-width: min(var(--menu-width, 19rem), max(19rem, 35vw));
+	--sl-text-h1: 2rem;
+	--sl-text-h2: 1.5rem;
+	--sl-text-h3: 1.25rem;
+	--sl-text-h4: 1rem;
+
+	--sl-color-accent-low: #263642;
+	--sl-color-accent: #6a929e;
+	--sl-color-accent-high: var(--aqua);
+	--sl-color-text-accent: var(--aqua);
+	--sl-color-white: #fff;
+	--sl-color-gray-1: #ebebeb;
+	--sl-color-gray-2: #ebebeb;
+	--sl-color-gray-3: #afafaf;
+	--sl-color-gray-4: #7a8596;
+	--sl-color-gray-5: #434b58;
+	--sl-color-gray-6: var(--raised);
+	--sl-color-black: var(--ink);
+	--sl-color-bg-nav: var(--ink);
+	--sl-color-bg-sidebar: var(--ink);
+	--sl-color-bg-inline-code: var(--raised);
+	--sl-color-hairline: var(--line);
+	--sl-color-hairline-light: var(--line);
+	--sl-color-hairline-shade: var(--line);
+}
+:root:not([data-has-toc]) {
+	--sl-content-width: 65rem;
+}
+@media (min-width: 50rem) {
+	:root {
+		--sl-nav-pad-x: 1.5rem;
+		--sl-content-pad-x: 3rem;
+		--sl-text-h1: 2.5rem;
+	}
+}
+.on-light {
+	display: none !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.card strong {
+	font-family: var(--font-title);
+	font-weight: 600;
+}
+:is(a, button, summary):focus-visible {
+	outline: 2px solid var(--sand);
+	outline-offset: 2px;
+}
+
+:is(.docs-nav, .page-actions) summary {
+	cursor: pointer;
+	list-style: none;
+}
+:is(.docs-nav, .page-actions) summary::-webkit-details-marker {
+	display: none;
+}
+
+.link-card::after,
+:is(.docs-nav, .page-actions) summary::after {
+	content: '';
+	width: 0.45rem;
+	height: 0.45rem;
+	border: solid var(--sl-color-gray-3);
+	border-width: 1.5px 1.5px 0 0;
+	rotate: 45deg;
+}

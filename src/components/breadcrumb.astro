@@ -1,0 +1,23 @@
+---
+import { flatten } from '#src/flatten.ts';
+import { type Group, href, type Item } from '#src/nav.ts';
+
+interface Props {
+	group: Group;
+}
+
+const { group } = Astro.props;
+const { id } = Astro.locals.starlightRoute;
+
+const isAbovePage = (item: Item) => flatten(item.items).some((child) => child.id === id);
+const parents = flatten(group.items).filter(isAbovePage);
+---
+
+<p>
+	{group.label && <span>{group.label}</span>}
+	{parents.map((item) => (
+		<span>
+			<a href={href(item.id)}>{item.label}</a>
+		</span>
+	))}
+</p>

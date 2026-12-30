@@ -1,0 +1,31 @@
+---
+import TableOfContents from '@astrojs/starlight/components/TableOfContents.astro';
+import Icon from '#src/components/icon.astro';
+import { stringsFor } from '#src/strings.ts';
+
+const { locale, toc } = Astro.locals.starlightRoute;
+---
+
+{/* A column on wide screens, a popover (opened in pageTitle.astro) on small ones. */}
+{toc && (
+	<div id="page-toc" popover>
+		<Icon name="toc" />
+		<TableOfContents />
+		<button
+			type="button"
+			popovertarget="page-toc"
+			popovertargetaction="hide"
+			aria-label={stringsFor(locale).close}
+		>
+			×
+		</button>
+	</div>
+)}
+
+<script>
+	const panel = document.querySelector<HTMLElement>('#page-toc');
+	panel?.addEventListener('click', (event) => {
+		if ((event.target as Element).closest('a')) panel.hidePopover();
+	});
+	matchMedia('(min-width: 72rem)').addEventListener('change', () => panel?.hidePopover());
+</script>

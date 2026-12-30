@@ -1,0 +1,34 @@
+---
+import Icon from '#src/components/icon.astro';
+import { stringsFor } from '#src/strings.ts';
+
+const strings = stringsFor(Astro.locals.starlightRoute.locale);
+---
+
+{/* Runs before paint, so a saved width does not jump. */}
+<script is:inline>
+	try {
+		const width = Number.parseInt(localStorage.getItem('menu-width'), 10);
+		if (width >= 0) document.documentElement.style.setProperty('--menu-width', `${width}px`);
+		document.documentElement.toggleAttribute('data-menu-hidden', width === 0);
+	} catch {
+		// storage is blocked
+	}
+</script>
+
+<hr
+	class="menu-resizer"
+	tabindex="0"
+	aria-orientation="vertical"
+	aria-label={strings.resizeMenu}
+	aria-controls="starlight__sidebar"
+	aria-valuemin="0"
+	aria-valuenow="304"
+>
+<button type="button" class="menu-show" aria-label={strings.showMenu} title={strings.showMenu}>
+	<Icon name="menu" />
+</button>
+
+<script>
+	import '#src/scripts/menuResizer.ts';
+</script>

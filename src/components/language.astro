@@ -1,0 +1,19 @@
+---
+import { href, pairs } from '#src/nav.ts';
+
+const { id, locale } = Astro.locals.starlightRoute;
+const isChinese = locale === 'zh';
+// no translation: link to the other language's home page
+const languages = [
+	{ label: 'English', lang: 'en', current: !isChinese, page: isChinese ? (pairs[id] ?? '') : id },
+	{ label: '繁體中文', lang: 'zh-TW', current: isChinese, page: isChinese ? id : (pairs[id] ?? 'zh') },
+];
+---
+
+<nav class="language" aria-label={Astro.locals.t('languageSelect.accessibleLabel')}>
+	{languages.map(({ label, lang, current, page }) => (
+		<a href={href(page)} lang={lang} hreflang={lang} aria-current={current ? 'true' : undefined}>
+			{label}
+		</a>
+	))}
+</nav>

@@ -1,0 +1,26 @@
+---
+const { lang, lastUpdated } = Astro.locals.starlightRoute;
+const format = (dateStyle: 'medium' | 'long') =>
+	lastUpdated?.toLocaleDateString(lang, { dateStyle, timeZone: 'UTC' });
+---
+
+{lastUpdated && (
+	<p>
+		{Astro.locals.t('page.lastUpdated')}{' '}
+		<time datetime={lastUpdated.toISOString()} title={format('long')}>
+			{format('medium')}
+		</time>
+	</p>
+)}
+
+<script>
+	// counted when the page is read, not at build time
+	const time = document.querySelector<HTMLTimeElement>('footer time');
+	if (time) {
+		const days = Math.max(0, (Date.now() - Date.parse(time.dateTime)) / 86_400_000);
+		const relative = new Intl.RelativeTimeFormat(document.documentElement.lang, { numeric: 'auto' });
+		if (days >= 365) time.textContent = relative.format(-Math.floor(days / 365), 'year');
+		else if (days >= 30) time.textContent = relative.format(-Math.max(1, Math.floor(days / 30.4)), 'month');
+		else time.textContent = relative.format(-Math.floor(days), 'day');
+	}
+</script>

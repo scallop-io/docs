@@ -1,0 +1,46 @@
+---
+import Search from '@astrojs/starlight/components/Search.astro';
+import { flatten } from '#src/flatten.ts';
+import { groupsFor, href, pairs } from '#src/nav.ts';
+import { stringsFor } from '#src/strings.ts';
+
+const PAGES = [
+	'scalloper-guide/how-to-supply-on-scallop',
+	'scalloper-guide/how-to-borrow-on-scallop',
+	'scalloper-guide/how-to-avoid-liquidation',
+	'other/faqs',
+	'integrations/package-addresses',
+	'typescript-sdk/intro',
+];
+
+const { locale } = Astro.locals.starlightRoute;
+const all = groupsFor(locale).flatMap((group) =>
+	flatten(group.items).map(({ id, label }) => ({ id, label, group: group.label })),
+);
+const links = PAGES.map((page) => {
+	const id = locale === 'zh' ? pairs[page] : page;
+	const link = all.find((item) => item.id === id);
+	if (!link) throw new Error(`search.astro: no page ${page} for ${locale ?? 'en'}`);
+	return link;
+});
+---
+
+<Search />
+
+{/* Starlight's search window has no slot, so the script moves this in. */}
+<template id="quick-links">
+	<nav class="quick-links" aria-labelledby="quick-links-title">
+		<h2 id="quick-links-title">{stringsFor(locale).quickLinks}</h2>
+		{links.map(({ id, label, group }) => (
+			<a href={href(id)}>
+				{label}
+				<small>{group}</small>
+			</a>
+		))}
+	</nav>
+</template>
+
+<script>
+	const links = document.querySelector<HTMLTemplateElement>('#quick-links')!;
+	document.querySelector('site-search .search-container')?.append(links.content);
+</script>

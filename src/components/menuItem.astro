@@ -1,0 +1,24 @@
+---
+import type { ComponentProps } from 'astro/types';
+import Icon from '#src/components/icon.astro';
+
+interface Props {
+	icon: ComponentProps<typeof Icon>['name'];
+	text: string[];
+	href?: string;
+	[data: `data-${string}`]: boolean;
+}
+
+const { icon, text, href, ...data } = Astro.props;
+const [title, about] = text;
+const Tag = href ? 'a' : 'button';
+const attributes = href ? { href, target: '_blank', rel: 'noopener' } : { type: 'button' as const };
+---
+
+<Tag {...attributes} {...data}>
+	<Icon name={icon} />
+	<span>
+		<strong class:list={{ out: href }}>{title}</strong>
+		{about && <small>{about}</small>}
+	</span>
+</Tag>

@@ -1,0 +1,225 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "astro",
+  "buildCommand": "(git fetch --unshallow --quiet https://github.com/scallop-io/docs master || true) && pnpm build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "functions": {
+    "api/*.js": {
+      "includeFiles": "src/generated/docs.json"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/mcp",
+      "destination": "/api/mcp"
+    },
+    {
+      "source": "/~gitbook/mcp",
+      "destination": "/api/mcp"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/emerging-asset",
+      "destination": "/scallop-lend/emerging-asset",
+      "permanent": true
+    },
+    {
+      "source": "/integrations",
+      "destination": "/integrations/core-architecture",
+      "permanent": true
+    },
+    {
+      "source": "/other",
+      "destination": "/other/faqs",
+      "permanent": true
+    },
+    {
+      "source": "/other/logo-and-pictures",
+      "destination": "/other/brand-kit",
+      "permanent": true
+    },
+    {
+      "source": "/protocol",
+      "destination": "/protocol/data",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-lend",
+      "destination": "/scallop-lend/start",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui",
+      "destination": "/scallop-lend/start",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/auditing",
+      "destination": "/protocol/auditing",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/borrowing",
+      "destination": "/scallop-lend/borrowing",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/bug-bounty",
+      "destination": "/protocol/bug-bounty",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/deposit-and-lending",
+      "destination": "/scallop-lend/lending",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/faqs",
+      "destination": "/other/faqs",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/interest-rate",
+      "destination": "/scallop-lend/interest-rate",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/interest-rate-and-fees",
+      "destination": "/scallop-lend/interest-rate",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/lending",
+      "destination": "/scallop-lend/lending",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/lending-and-deposit",
+      "destination": "/scallop-lend/lending",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/lending/scoin",
+      "destination": "/scallop-lend/lending/scoin",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/liquidations",
+      "destination": "/scallop-lend/liquidations",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/master",
+      "destination": "/scallop-lend/start",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/oracles",
+      "destination": "/protocol/oracles",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/risks",
+      "destination": "/scallop-lend/risks",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/risks-and-auditing",
+      "destination": "/scallop-lend/risks",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/risks-and-auditing-1",
+      "destination": "/protocol/auditing",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/start",
+      "destination": "/scallop-lend/start",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-on-sui/usdsca",
+      "destination": "/token/scallop-token",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-pools/faqs",
+      "destination": "/scallop-lend/risks",
+      "permanent": true
+    },
+    {
+      "source": "/scalloper-guide",
+      "destination": "/scalloper-guide/how-to-supply-on-scallop",
+      "permanent": true
+    },
+    {
+      "source": "/token",
+      "destination": "/token/scallop-token",
+      "permanent": true
+    },
+    {
+      "source": "/typescript-sdk",
+      "destination": "/typescript-sdk/intro",
+      "permanent": true
+    },
+    {
+      "source": "/whats-new",
+      "destination": "/whats-new/usdc-native",
+      "permanent": true
+    },
+    {
+      "source": "/zh/integrations",
+      "destination": "/zh/integrations/bao-he-xiang-guan-wu-jian-di-zhi",
+      "permanent": true
+    },
+    {
+      "source": "/zh/other",
+      "destination": "/zh/other/faqs",
+      "permanent": true
+    },
+    {
+      "source": "/zh/protocol",
+      "destination": "/zh/protocol/shu-ju",
+      "permanent": true
+    },
+    {
+      "source": "/zh/scallop-lend",
+      "destination": "/zh/scallop-lend/start",
+      "permanent": true
+    },
+    {
+      "source": "/zh/scalloper-guide",
+      "destination": "/zh/scalloper-guide/zen-mo-zai-scallop-shang-fang-dai-cun-kuan",
+      "permanent": true
+    },
+    {
+      "source": "/zh/token",
+      "destination": "/zh/token/scallop-token",
+      "permanent": true
+    },
+    {
+      "source": "/zh/typescript-sdk",
+      "destination": "/zh/typescript-sdk/intro",
+      "permanent": true
+    },
+    {
+      "source": "/zh/whats-new",
+      "destination": "/zh/whats-new/borrowing",
+      "permanent": true
+    },
+    {
+      "source": "/zh/xin-xing-zi-chan",
+      "destination": "/zh/scallop-lend/xin-xing-zi-chan",
+      "permanent": true
+    },
+    {
+      "source": "/scallop-lend/bug-bounty",
+      "destination": "/protocol/bug-bounty",
+      "permanent": true
+    }
+  ]
+}
