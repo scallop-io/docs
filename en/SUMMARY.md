@@ -89,6 +89,22 @@ hidden: true
 * [Referral Program](typescript-sdk/referral-program.md)
 * [Flash Loan](typescript-sdk/flash-loan.md)
 
+## Perps Developers
+
+* [Overview](perps-developers/README.md)
+* [Architecture](perps-developers/architecture.md)
+* [Contract Functions](perps-developers/contract-functions.md)
+* [Package Addresses](perps-developers/package-addresses.md)
+* [Offchain Services](perps-developers/offchain/README.md)
+  * [Keeper](perps-developers/offchain/keeper.md)
+  * [Indexer and API](perps-developers/offchain/indexer-api.md)
+* [Perps TypeScript SDK](perps-developers/typescript-sdk/README.md)
+  * [Trading](perps-developers/typescript-sdk/trading.md)
+  * [Liquidity Pool](perps-developers/typescript-sdk/liquidity-pool.md)
+  * [Queries and Calculations](perps-developers/typescript-sdk/queries.md)
+  * [veSCA Fee Discount](perps-developers/typescript-sdk/vesca-discount.md)
+  * [Errors and Events](perps-developers/typescript-sdk/errors-and-events.md)
+
 ## other
 
 * [FAQs❔](other/faqs.md)

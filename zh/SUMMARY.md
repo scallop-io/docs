@@ -77,6 +77,22 @@
 * [推薦計畫](typescript-sdk/referral-program.md)
 * [閃電貸款](typescript-sdk/flash-loan.md)
 
+## Perps Developers
+
+* [概覽](perps-developers/README.md)
+* [架構](perps-developers/architecture.md)
+* [合約函式](perps-developers/contract-functions.md)
+* [套件地址](perps-developers/package-addresses.md)
+* [鏈下服務](perps-developers/offchain/README.md)
+  * [Keeper](perps-developers/offchain/keeper.md)
+  * [索引器與 API](perps-developers/offchain/indexer-api.md)
+* [Perps TypeScript SDK](perps-developers/typescript-sdk/README.md)
+  * [交易](perps-developers/typescript-sdk/trading.md)
+  * [流動性池](perps-developers/typescript-sdk/liquidity-pool.md)
+  * [查詢與計算](perps-developers/typescript-sdk/queries.md)
+  * [veSCA 手續費折扣](perps-developers/typescript-sdk/vesca-discount.md)
+  * [錯誤與事件](perps-developers/typescript-sdk/errors-and-events.md)
+
 ## other
 
 * [常見問題❔](other/faqs.md)
