@@ -4,6 +4,10 @@
 
 Scallop has completed Zellic, OtterSec, and MoveBit's smart contract auditing. Scallop Lend is an open-sourced protocol on the Sui blockchain so everyone can also be the Scallop Lend auditor.
 
+{% hint style="info" %}
+The reports on this page do not cover [Scallop Perps](../scallop-perps/README.md), which is in Beta and has no third-party audit report.
+{% endhint %}
+
 ### Core Smart Contract (Lending / Borrowing)
 
 **Scallop Smart Contract Auditing Report by Zellic:**

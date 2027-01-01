@@ -53,4 +53,7 @@ export const TRANSLATED_PATHS = {
 	'scalloper-guide/how-to-supply-on-scallop': 'zh/scalloper-guide/zen-mo-zai-scallop-shang-fang-dai-cun-kuan',
 	'scalloper-guide/how-to-borrow-on-scallop': 'zh/scalloper-guide/zen-mo-zai-scallop-shang-jie-kuan',
 	'scalloper-guide/how-to-avoid-liquidation': 'zh/scalloper-guide/zen-mo-bi-mian-qing-suan',
+	'scalloper-guide/how-to-trade-perps': 'zh/scalloper-guide/zen-mo-jiao-yi-yong-xu-he-yue',
+	'scalloper-guide/how-to-provide-perps-liquidity':
+		'zh/scalloper-guide/zen-mo-ti-gong-yong-xu-he-yue-liu-dong-xing',
 };

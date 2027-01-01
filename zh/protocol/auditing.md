@@ -4,6 +4,10 @@
 
 Scallop 已經完成了 Zellic、OtterSec 和 MoveBit 的智能合約審計。Scallop Lend 是一個開源協議，運行在 Sui 區塊鏈上，因此每個人都可以成為 Scallop Lend 的審計員。
 
+{% hint style="info" %}
+本頁的報告不包含 [Scallop Perps](../scallop-perps/README.md)。Scallop Perps 為 Beta 版本，沒有第三方審計報告。
+{% endhint %}
+
 ### 核心智能合約 (借貸)
 
 **Scallop 智能合約審計報告 by Zellic:**
