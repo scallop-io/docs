@@ -18,6 +18,10 @@ When a user's account becomes unhealthy and undergoes liquidation, a specific fe
 
 When users utilize flash loans—a financial instrument allowing for the borrowing of assets without collateral for a concise duration, typically within a single transaction block—there is a unique fee structure in place. Specifically, for these transactions, 0.1% of the flash loan amount is allocated to the protocol as income.
 
+## Scallop Perps Fees
+
+Scallop Perps charges a trading fee of 0.06% to 0.30% when an order fills, and a borrow fee while a position is open. The protocol receives 20% of these fees, and the other 80% stays in the liquidity pool. Funding, liquidation and liquidity pool fees are separate. See [Scallop Perps Fees](../scallop-perps/trading/fees.md).
+
 ## Sui Network Fee
 
 Sui Network Fees are necessary for processing your transactions on Scallop. These Sui transaction fees are deducted from your wallet when your transaction is executed. (Usually less than 0.0001 SUI)

@@ -10,6 +10,7 @@ veSCA 有助於減少流通的 $SCA 代幣數量，增強去中心化與市場�
 2. 借款獎勵加乘
 3. 加入扇貝忠誠計畫
 4. 獲得更高的推薦碼折扣/分潤等級
+5. [Scallop Perps 交易手續費折扣](../scallop-perps/vesca-fee-discount.md)，最高 20%
 
 ***
 

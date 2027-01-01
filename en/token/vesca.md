@@ -10,6 +10,7 @@ veSCA helps decrease the number of $SCA tokens available, which helps make the t
 2. Borrow Reward Boost
 3. Loyalty Program
 4. Referral Program / Tiered Fee Discount
+5. [Scallop Perps trading fee discount](../scallop-perps/vesca-fee-discount.md), up to 20%
 
 ***
 

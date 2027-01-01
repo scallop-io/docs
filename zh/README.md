@@ -4,7 +4,7 @@
 
 <figure><picture><source srcset=".gitbook/assets/logotype_primary_color_full_width.svg" media="(prefers-color-scheme: dark)"><img src=".gitbook/assets/logotype_reversed_primary_color_full_width.svg" alt=""></picture><figcaption><p>Scallop Logo</p></figcaption></figure>
 
-Scallop 是 Sui 生態系中新一代點對點貨幣市場，也是第一個獲得 Sui 基金會官方資助的 DeFi 協議。我們強調機構級品質、高度可組合性、透明性和強大的安全性。提供貸款/借貸、貸款衍生品、Sui PTB 建設工具、閃電貸款、SDK，以及用於代幣交換和橋接的界面。\
+Scallop 是 Sui 生態系中新一代點對點貨幣市場，也是第一個獲得 Sui 基金會官方資助的 DeFi 協議。我們強調機構級品質、高度可組合性、透明性和強大的安全性。提供貸款/借貸、貸款衍生品、Sui PTB 建設工具、閃電貸款、SDK，以及用於代幣交換和橋接的界面。[Scallop Perps](scallop-perps/README.md) 提供永續合約交易，目前為 Beta 版本。\
 \
 Scallop官方網站: [https://www.scallop.io](https://www.scallop.io/)
 

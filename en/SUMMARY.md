@@ -24,6 +24,23 @@ hidden: true
 * [Isolated Asset](scallop-lend/isolated-asset.md)
 * [Emerging Asset](scallop-lend/emerging-asset.md)
 
+## Scallop Perps
+
+* [Introduction](scallop-perps/README.md)
+* [How It Works](scallop-perps/how-it-works.md)
+* [Markets](scallop-perps/markets.md)
+* [Trading](scallop-perps/trading/README.md)
+  * [Orders](scallop-perps/trading/orders.md)
+  * [Positions and Margin](scallop-perps/trading/positions-and-margin.md)
+  * [Fees](scallop-perps/trading/fees.md)
+  * [Liquidation](scallop-perps/trading/liquidation.md)
+* [Liquidity Pool (SPLP)](scallop-perps/splp/README.md)
+  * [Provide and Withdraw](scallop-perps/splp/provide-and-withdraw.md)
+  * [LP Returns and Risks](scallop-perps/splp/returns-and-risks.md)
+* [Risk Management](scallop-perps/risk-management.md)
+* [veSCA Fee Discount](scallop-perps/vesca-fee-discount.md)
+* [Parameters](scallop-perps/parameters.md)
+
 ## PROTOCOL
 
 * [Data](protocol/data.md)
@@ -85,3 +102,5 @@ hidden: true
 * [How to Withdraw from Lending pools](scalloper-guide/how-to-withdraw-from-lending-pools.md)
 * [How to Borrow on Scallop](scalloper-guide/how-to-borrow-on-scallop.md)
 * [How to Avoid Liquidation](scalloper-guide/how-to-avoid-liquidation.md)
+* [How to Trade Perps](scalloper-guide/how-to-trade-perps.md)
+* [How to Provide Perps Liquidity](scalloper-guide/how-to-provide-perps-liquidity.md)
